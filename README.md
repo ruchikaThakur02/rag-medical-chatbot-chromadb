@@ -1,3 +1,4 @@
+
 # RAG Medical Chatbot (ChromaDB)
 
 ##  About Project
@@ -24,3 +25,4 @@ This project is an AI chatbot that answers questions using medical PDFs.
 
 * Add your own PDF files
 * chroma_db will be created automatically
+
